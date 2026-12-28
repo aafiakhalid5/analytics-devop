@@ -1,5 +1,5 @@
 PassengerId,Survived,Pclass,Name,Sex,Age,SibSp,Parch,Ticket,Fare,Cabin,Embarked
-2,2,2,2,2,2,2,2,2,2,2,2
+30,0,3,"Todoroff, Mr. Lalio",male,,0,0,349216,7.8958,2,2
 3,3,3,3,3,3,3,3,3,33,3,C
 4,4,4,4,44,4,4,4,4,4,44,4
 4,1,1,"Futrelle, Mrs. Jacques Heath (Lily May Peel)",female,35,1,0,113803,53.1,C123,S
